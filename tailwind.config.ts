@@ -9,8 +9,8 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        primary: "#0F172A", // Dark background
+        accent: "#14B8A6",  // Highlight color
       },
     },
   },
